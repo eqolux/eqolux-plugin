@@ -1,8 +1,8 @@
 {
   "name": "eqolux",
   "displayName": "Eqolux",
-  "version": "0.3.1",
-  "description": "Analyze your restaurant and hotel purchasing data from Eqolux: spend by supplier, establishment and category, product prices and their evolution, savings opportunities, origins and carbon footprint, with links back to the Eqolux app.",
+  "version": "0.4.0",
+  "description": "Analyze your restaurant and hotel purchasing data from Eqolux: spend by supplier, establishment and category, product prices and their evolution, savings opportunities, origins and carbon footprint, with links back to the Eqolux app. Import your recipe sheets from your files as drafts to review, after you approve a recap (organizations with Eqolux's menu engineering module, Menus).",
   "icon": "./assets/logo.png",
   "author": {
     "name": "Eqolux",
@@ -22,6 +22,8 @@
     "hotels",
     "food cost",
     "suppliers",
-    "invoices"
+    "invoices",
+    "recipes",
+    "menu engineering"
   ]
 }

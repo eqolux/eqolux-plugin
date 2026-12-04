@@ -3,13 +3,13 @@ name: eqolux-savings-opportunities
 description: Find savings in restaurant or hotel purchasing with Eqolux — the same product bought at very different prices, price increases, purchases above a negotiated fixed price. Use when the user asks where they could save money, why costs went up, which prices increased, or wants to prepare a supplier negotiation.
 license: MIT
 metadata:
-  version: '0.3.0'
+  version: '0.4.0'
   author: Eqolux
 ---
 
 # Savings opportunities in Eqolux data
 
-The Eqolux connector provides `list_organizations`, `describe_data` and `run_sql_query`. `describe_data` documents the data, gives the conventions (authoritative) and ends with tested analysis guides, including one per kind of savings below. This skill gives the method, the default thresholds and how to present the findings.
+The Eqolux connector provides `list_organizations`, `describe_data` and `run_sql_query` for analysis. `describe_data` documents the data, gives the conventions (authoritative) and ends with tested analysis guides, including one per kind of savings below. This skill gives the method, the default thresholds and how to present the findings.
 
 ## Before querying
 

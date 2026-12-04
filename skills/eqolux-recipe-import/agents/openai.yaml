@@ -1,0 +1,4 @@
+interface:
+  display_name: "Eqolux recipe import"
+  short_description: "Import recipe sheets from your files into Eqolux as drafts to review"
+  default_prompt: "Import the recipe sheets in this file into Eqolux. Show me the recap before importing anything."
