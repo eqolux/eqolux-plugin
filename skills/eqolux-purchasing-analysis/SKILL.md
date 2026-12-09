@@ -3,13 +3,13 @@ name: eqolux-purchasing-analysis
 description: Analyze restaurant and hotel purchasing data in Eqolux — spend by supplier, establishment, category or period, product prices and their evolution, origins and carbon footprint. Use whenever the user asks about their purchases, suppliers, invoices, delivery notes, products, prices, food cost or CO2 tracked in Eqolux.
 license: MIT
 metadata:
-  version: '0.3.0'
+  version: '0.4.0'
   author: Eqolux
 ---
 
 # Eqolux purchasing analysis
 
-Eqolux reads supplier documents (invoices, delivery notes, credit notes) for restaurant and hotel groups and turns them into structured purchase data. The Eqolux connector provides three tools:
+Eqolux reads supplier documents (invoices, delivery notes, credit notes) for restaurant and hotel groups and turns them into structured purchase data. The Eqolux connector provides three tools for analysis:
 
 - `list_organizations`: the organizations (groups) the user belongs to, with their ids
 - `describe_data`: the data `run_sql_query` can read, the conventions that keep the numbers right, and tested analysis guides
@@ -33,7 +33,7 @@ The connector is the reference for the data: the tables, columns, conventions an
 4. **Query.** Pass the period of the question as `period_start` and `period_end`. Without one, the tool uses the last 12 months; to compare two periods (this year against last year), pass one period that covers both and split it in the query. Aggregate in the query rather than fetching rows to aggregate yourself: results stop at 500 rows. If a query times out, pass a shorter period or restrict it to one establishment. If Eqolux answers that it is busy, wait about 30 seconds before trying again.
 5. **Answer** following the rules below.
 
-For savings, price increases and negotiated prices, use the `eqolux-savings-opportunities` skill.
+For savings, price increases and negotiated prices, use the `eqolux-savings-opportunities` skill. To import recipe sheets into Eqolux, use the `eqolux-recipe-import` skill.
 
 ## Judgment the data cannot give
 
